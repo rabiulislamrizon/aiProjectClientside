@@ -1,0 +1,244 @@
+[
+  {
+    "id": 1,
+    "title": "Very Solid!!",
+    "feedback": "This professional design bundle includes everything I need for my projects. The customizable templates and high-quality assets have saved me countless hours. The vector files and mockups are perfectly organized, making it easy to create stunning presentations.",
+    "author": {
+      "name": "Nicholas Favors",
+      "title": "Graphic Designer",
+      "image": "/assets/img/testimonial/1.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 2,
+    "title": "Highly Recommended",
+    "feedback": "The wall art collection has completely transformed my digital print business. Each design is modern and versatile, perfect for various home decor styles. The high-resolution files make printing a breeze, and my customers love the results.",
+    "author": {
+      "name": "Elaine Duncan",
+      "title": "Graphic Designer",
+      "image": "/assets/img/testimonial/2-female.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 3,
+    "title": "Exceptional Quality",
+    "feedback": "The t-shirt design templates are exactly what my print-on-demand business needed. The variety of styles and themes helps me cater to different market segments. The mockup generators make it easy to showcase designs professionally.",
+    "author": {
+      "name": "Roderick Davila",
+      "title": "Apparel Designer",
+      "image": "/assets/img/testimonial/3-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 4,
+    "title": "Impressive Results",
+    "feedback": "The attention to detail in these marketing templates is outstanding. From social media posts to email campaigns, everything is designed for maximum impact. The analytics integration has helped track our campaign success effectively.",
+    "author": {
+      "name": "Albert L. Estrada",
+      "title": "Marketing Specialist",
+      "image": "/assets/img/testimonial/5.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 5,
+    "title": "Great Support",
+    "feedback": "The SEO optimization tools included in this package have significantly improved our website rankings. The keyword research templates and content planning tools are invaluable for our digital marketing strategy.",
+    "author": {
+      "name": "Alissa Enriquez",
+      "title": "SEO Specialist",
+      "image": "/assets/img/testimonial/6-female.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 6,
+    "title": "Value for Money",
+    "feedback": "As a web designer, these UI kits and template bundles have been a game-changer. The responsive layouts and modern design elements help create stunning websites quickly and efficiently.",
+    "author": {
+      "name": "Matthew M. Cline",
+      "title": "Web Designer",
+      "image": "/assets/img/testimonial/8.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 7,
+    "title": "Reliable Service",
+    "feedback": "The brand identity templates have streamlined our design process considerably. Each element is customizable and perfectly suited for modern businesses.",
+    "author": {
+      "name": "Margaret R. Shell",
+      "title": "SEO Specialist",
+      "image": "/assets/img/testimonial/7-female.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 8,
+    "title": "Quick and Efficient",
+    "feedback": "These freelance proposal and invoice templates have revolutionized my business management. The professional layouts and easy customization options save hours of work.",
+    "author": {
+      "name": "Don B. McCleary",
+      "title": "Freelancer",
+      "image": "/assets/img/testimonial/12.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 9,
+    "title": "High-Quality Work",
+    "feedback": "The illustration templates and vector graphics are perfect for creating unique designs. The layered files make customization a breeze, and the style variations offer great creative flexibility.",
+    "author": {
+      "name": "Lisa  Grier",
+      "title": "Graphic Designer",
+      "image": "/assets/img/testimonial/9-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 10,
+    "title": "Innovative Solutions",
+    "feedback": "These business planning templates and financial modeling tools have been essential for our startup. The pre-built formulas and professional layouts make creating business documents effortless.",
+    "author": {
+      "name": "Noah Prindle",
+      "title": "Business Owner",
+      "image": "/assets/img/testimonial/14.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 11,
+    "title": "Above and Beyond",
+    "feedback": "The event planning templates and timeline tools have made project management so much easier. The customizable schedules and budget trackers are particularly useful for large events.",
+    "author": {
+      "name": "Jennifer J. Purser",
+      "title": "Event Planner",
+      "image": "/assets/img/testimonial/10-female.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 12,
+    "title": "Superb Team",
+    "feedback": "As an e-commerce owner, these product photography templates and mockup generators have elevated our product presentations significantly. The lighting presets are particularly impressive.",
+    "author": {
+      "name": "Roberto Tackett",
+      "title": "E-Commerce Owner",
+      "image": "/assets/img/testimonial/16.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 13,
+    "title": "Fast Delivery",
+    "feedback": "The photography presets and editing tools have streamlined my workflow immensely. The variety of styles helps maintain consistency across different shooting conditions.",
+    "author": {
+      "name": "Chris Hemsworth",
+      "title": "Photographer",
+      "image": "/assets/img/testimonial/17.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 14,
+    "title": "Fantastic Experience",
+    "feedback": "The web development resources and code snippets have accelerated our project delivery times. The documentation is thorough and the components are well-organized.",
+    "author": {
+      "name": "Allen Huntington",
+      "title": "Web Developer",
+      "image": "/assets/img/testimonial/11-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 15,
+    "title": "Professionalism",
+    "feedback": "The SEO audit tools and analytics templates have helped us improve our clients' search rankings significantly. The reporting features make client communication much more effective.",
+    "author": {
+      "name": "Cary A. Lockett",
+      "title": "SEO Expert",
+      "image": "/assets/img/testimonial/18.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 16,
+    "title": "Great Attention to Detail",
+    "feedback": "The lead generation templates and marketing funnels have transformed our customer acquisition process. The conversion tracking tools provide valuable insights.",
+    "author": {
+      "name": "Mary J. Lampkin",
+      "title": "Lead Generator",
+      "image": "/assets/img/testimonial/13-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 17,
+    "title": "Dependable Service",
+    "feedback": "The digital marketing templates and campaign trackers have made managing multiple clients much more efficient. The automated reporting features save hours of work each week.",
+    "author": {
+      "name": "Ruben Hedman",
+      "title": "Digital Marketer",
+      "image": "/assets/img/testimonial/19.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 18,
+    "title": "Thorough and Detailed",
+    "feedback": "As a content creator, the social media templates and content planning tools have been invaluable. The engagement tracking features help optimize our posting strategy.",
+    "author": {
+      "name": "Karen Bentley",
+      "title": "Content Creator",
+      "image": "/assets/img/testimonial/15-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 19,
+    "title": "Very Pleased",
+    "feedback": "The entrepreneurship resources and business planning templates have guided our startup journey effectively. The financial modeling tools are particularly useful.",
+    "author": {
+      "name": "Willie McKinney",
+      "title": "Entrepreneur",
+      "image": "/assets/img/testimonial/22.jpg"
+    },
+    "rating": 4
+  },
+  {
+    "id": 20,
+    "title": "Top Notch",
+    "feedback": "The fashion design templates and pattern making resources have streamlined my design process. The technical drawing tools are especially valuable for production.",
+    "author": {
+      "name": "Dana K. Conner",
+      "title": "Fashion Designer",
+      "image": "/assets/img/testimonial/20-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 21,
+    "title": "Consistently Good",
+    "feedback": "These business management tools have helped streamline our operations. The workflow templates and project tracking systems are excellent for team coordination.",
+    "author": {
+      "name": "Marilyn Mecham",
+      "title": "Business Owner",
+      "image": "/assets/img/testimonial/21-female.jpg"
+    },
+    "rating": 5
+  },
+  {
+    "id": 22,
+    "title": "Friendly and Helpful",
+    "feedback": "The photo editing presets and retouching tools have enhanced my photography workflow significantly. The included tutorials made implementation straightforward.",
+    "author": {
+      "name": "James K. Wilson",
+      "title": "Photographer",
+      "image": "/assets/img/testimonial/23.jpg"
+    },
+    "rating": 4
+  }
+]
